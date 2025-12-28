@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Health & Wellness Awareness</title>
+  <style>
+    /* Import clean medical-style font */
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        background: linear-gradient(to bottom, #eef7f9, #ffffff);
+        color: #2f3e46;
+        line-height: 1.7;
+    }
+
+    /* Header */
+    header {
+        background: linear-gradient(135deg, #2bb0ed, #2ec4b6);
+        color: white;
+        padding: 35px 20px;
+        text-align: center;
+        box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+    }
+
+    header h1 {
+        margin-bottom: 8px;
+        font-size: 34px;
+        font-weight: 600;
+    }
+
+    header p {
+        font-size: 16px;
+        opacity: 0.95;
+    }
+
+    /* Sections */
+    section {
+        padding: 25px 30px;
+        max-width: 900px;
+        margin: 25px auto;
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+    }
+
+    h2 {
+        color: #2bb0ed;
+        margin-bottom: 12px;
+        font-weight: 600;
+    }
+
+    p {
+        font-size: 15px;
+        color: #4a5d63;
+    }
+
+    /* Healthy tips box */
+    .tips {
+        background-color: #f0fbfa;
+        border-left: 6px solid #2ec4b6;
+    }
+
+    ul {
+        padding-left: 20px;
+    }
+
+    ul li {
+        margin-bottom: 10px;
+        font-size: 15px;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #1b3a4b;
+        color: #e6f4f1;
+        text-align: center;
+        padding: 18px;
+        margin-top: 40px;
+        font-size: 14px;
+    }
+
+    /* Dialogflow chatbot theme */
+    df-messenger {
+        --df-messenger-bot-message: #e6f4f1;
+        --df-messenger-button-titlebar-color: #2bb0ed;
+        --df-messenger-chat-background-color: #ffffff;
+        --df-messenger-font-color: #2f3e46;
+        --df-messenger-user-message: #d1f2eb;
+    }
+</style>
+
+</head>
+<body>
+
+    <header>
+        <h1>Health & Wellness Awareness</h1>
+        <p>Your journey to a healthier life starts here</p>
+    </header>
+
+    <section>
+        <h2>Why Health & Wellness Matters</h2>
+        <p>
+            Health and wellness are essential for living a happy and productive life.
+            Maintaining good physical and mental health helps prevent diseases,
+            reduces stress, and improves overall quality of life.
+        </p>
+    </section>
+
+    <section class="tips">
+        <h2>Healthy Living Tips</h2>
+        <ul>
+            <li>Eat a balanced and nutritious diet</li>
+            <li>Exercise regularly</li>
+            <li>Get enough sleep every night</li>
+            <li>Drink plenty of water</li>
+            <li>Practice mindfulness and stress management</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Mental Wellness</h2>
+        <p>
+            Mental health is just as important as physical health. Taking breaks,
+            talking to loved ones, and seeking professional help when needed can
+            greatly improve mental well-being.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2025 Health & Wellness Awareness | Stay Healthy, Stay Happy</p>
+    </footer>
+<script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<df-messenger
+  intent="WELCOME"
+  chat-title="HealthGuide-Bot"
+  agent-id="4be61333-947a-4de2-b107-d7685e69587a"
+  language-code="en"
+></df-messenger>
+</body>
+</html>
